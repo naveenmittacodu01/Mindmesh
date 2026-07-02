@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /library
+Disallow: /tutor
+Disallow: /exams
+Disallow: /flashcards
+Disallow: /quiz
+Disallow: /planner
+Disallow: /research
+Disallow: /career
+Disallow: /analytics
+Disallow: /notifications
+Disallow: /community
+Disallow: /settings
+Disallow: /subjects
+Disallow: /knowledge-graph
